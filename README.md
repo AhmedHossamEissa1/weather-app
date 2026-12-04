@@ -73,7 +73,6 @@ Put your own key in `lib/services/WeatherService.dart` (the `apikey` field), the
 flutter run
 ```
  
-> Never commit a real API key to a public repository. See the next section for how to move it out of the code.
  
 ## Known limitations and next steps
  
